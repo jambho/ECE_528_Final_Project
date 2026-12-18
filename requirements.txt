@@ -1,0 +1,4 @@
+opencv-python>=4.8,<5  # camera capture, drawing, keyboard input
+ultralytics>=8.0       # YOLOv8n person detection (loads yolov8n.pt)
+python-can>=4.3        # MKS SERVO42D/57D drivers over CAN (CANable, slcan)
+pyserial>=3.5          # serial transport used by python-can's slcan interface

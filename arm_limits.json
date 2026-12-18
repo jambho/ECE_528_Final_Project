@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "frame": "joint degrees from each driver's encoder zero (the pose it powered on in, or the pose zeroed with Z during calibration)",
+  "saved_at": "2026-11-28 20:55:54",
+  "joints": {
+    "pan": {
+      "can_id": 1,
+      "gear_ratio": 13.5,
+      "min_deg": -78.16,
+      "max_deg": 78.05
+    },
+    "tilt": {
+      "can_id": 3,
+      "gear_ratio": 150.0,
+      "min_deg": -34.64,
+      "max_deg": 114.84
+    },
+    "shoulder": {
+      "can_id": 2,
+      "gear_ratio": 150.0,
+      "min_deg": -78.88,
+      "max_deg": 53.09
+    }
+  }
+}
